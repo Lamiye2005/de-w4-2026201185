@@ -14,3 +14,75 @@
 2026-12-19 09:31:40,298 WARNING client RETRY page=6 attempt=2 wait=2.21
 2026-12-19 09:31:44,586 INFO client HTTP page=6 attempt=3 status=200
 2026-12-19 09:31:44,586 INFO extract Extract bitdi: day=2026-11-03 pages=5 rows=96
+2026-12-19 09:45:38,749 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 09:45:53,364 INFO transform Silver yazildi: silver\2026-11-03\readings.parquet
+2026-12-19 09:46:14,952 INFO transform Validate OK: 96 setir
+2026-12-19 09:46:14,966 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 09:53:32,117 INFO pipeline Pipeline basladi: day=2026-11-03
+2026-12-19 09:53:32,118 INFO extract Extract basladi: day=2026-11-03
+2026-12-19 09:53:34,190 INFO client HTTP page=1 attempt=1 status=200
+2026-12-19 09:53:36,245 INFO client HTTP page=2 attempt=1 status=200
+2026-12-19 09:53:38,303 INFO client HTTP page=3 attempt=1 status=200
+2026-12-19 09:53:40,372 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 09:53:42,428 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 09:53:44,484 INFO client HTTP page=6 attempt=1 status=200
+2026-12-19 09:53:44,485 INFO extract Extract bitdi: day=2026-11-03 pages=5 rows=96
+2026-12-19 09:53:44,507 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 09:53:44,539 INFO transform Silver yazildi: silver\2026-11-03\readings.parquet
+2026-12-19 09:53:44,593 INFO transform Validate OK: 96 setir
+2026-12-19 09:53:44,605 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 09:53:45,763 INFO pipeline Pipeline basladi: day=2026-11-03
+2026-12-19 09:53:45,764 INFO extract Extract basladi: day=2026-11-03
+2026-12-19 09:53:47,825 INFO client HTTP page=1 attempt=1 status=200
+2026-12-19 09:53:49,911 INFO client HTTP page=2 attempt=1 status=200
+2026-12-19 09:53:51,999 INFO client HTTP page=3 attempt=1 status=200
+2026-12-19 09:53:54,088 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 09:53:56,177 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 09:53:58,265 INFO client HTTP page=6 attempt=1 status=503
+2026-12-19 09:53:58,266 WARNING client RETRY page=6 attempt=1 wait=1.30
+2026-12-19 09:54:01,638 INFO client HTTP page=6 attempt=2 status=200
+2026-12-19 09:54:01,640 INFO extract Extract bitdi: day=2026-11-03 pages=5 rows=96
+2026-12-19 09:54:01,658 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 09:54:01,682 INFO transform Silver yazildi: silver\2026-11-03\readings.parquet
+2026-12-19 09:54:01,718 INFO transform Validate OK: 96 setir
+2026-12-19 09:54:01,730 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 09:57:12,359 INFO pipeline Pipeline basladi: day=2026-11-03
+2026-12-19 09:57:12,360 INFO extract Extract basladi: day=2026-11-03
+2026-12-19 09:57:14,423 INFO client HTTP page=1 attempt=1 status=200
+2026-12-19 09:57:16,478 INFO client HTTP page=2 attempt=1 status=503
+2026-12-19 09:57:16,480 WARNING client RETRY page=2 attempt=1 wait=1.06
+2026-12-19 09:57:19,606 INFO client HTTP page=2 attempt=2 status=200
+2026-12-19 09:57:21,662 INFO client HTTP page=3 attempt=1 status=503
+2026-12-19 09:57:21,663 WARNING client RETRY page=3 attempt=1 wait=1.05
+2026-12-19 09:57:24,777 INFO client HTTP page=3 attempt=2 status=503
+2026-12-19 09:57:24,778 WARNING client RETRY page=3 attempt=2 wait=2.83
+2026-12-19 09:57:29,663 INFO client HTTP page=3 attempt=3 status=200
+2026-12-19 09:57:31,721 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 09:57:33,778 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 09:57:35,853 INFO client HTTP page=6 attempt=1 status=200
+2026-12-19 09:57:35,854 INFO extract Extract bitdi: day=2026-11-03 pages=5 rows=96
+2026-12-19 09:57:35,877 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 09:57:35,906 INFO transform Silver yazildi: silver\2026-11-03\readings.parquet
+2026-12-19 09:57:35,945 INFO transform Validate OK: 96 setir
+2026-12-19 09:57:35,955 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 09:57:36,021 INFO load Load: day=2026-11-03 verilen=4 COUNT evvel=0 sonra=4
+2026-12-19 09:57:36,033 INFO pipeline Pipeline bitdi: day=2026-11-03
+2026-12-19 09:57:37,113 INFO pipeline Pipeline basladi: day=2026-11-03
+2026-12-19 09:57:37,114 INFO extract Extract basladi: day=2026-11-03
+2026-12-19 09:57:39,188 INFO client HTTP page=1 attempt=1 status=200
+2026-12-19 09:57:41,274 INFO client HTTP page=2 attempt=1 status=200
+2026-12-19 09:57:43,360 INFO client HTTP page=3 attempt=1 status=200
+2026-12-19 09:57:45,448 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 09:57:47,537 INFO client HTTP page=5 attempt=1 status=503
+2026-12-19 09:57:47,537 WARNING client RETRY page=5 attempt=1 wait=1.47
+2026-12-19 09:57:51,081 INFO client HTTP page=5 attempt=2 status=429
+2026-12-19 09:57:51,082 WARNING client RETRY page=5 attempt=2 wait=2.10
+2026-12-19 09:57:55,256 INFO client HTTP page=5 attempt=3 status=200
+2026-12-19 09:57:57,342 INFO client HTTP page=6 attempt=1 status=200
+2026-12-19 09:57:57,343 INFO extract Extract bitdi: day=2026-11-03 pages=5 rows=96
+2026-12-19 09:57:57,362 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 09:57:57,387 INFO transform Silver yazildi: silver\2026-11-03\readings.parquet
+2026-12-19 09:57:57,423 INFO transform Validate OK: 96 setir
+2026-12-19 09:57:57,433 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 09:57:57,490 INFO load Load: day=2026-11-03 verilen=4 COUNT evvel=4 sonra=4
+2026-12-19 09:57:57,500 INFO pipeline Pipeline bitdi: day=2026-11-03

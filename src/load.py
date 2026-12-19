@@ -1,4 +1,4 @@
-import logging
+﻿import logging
 import os
 
 import duckdb
@@ -35,10 +35,10 @@ def load(gold_df, day):
     con = duckdb.connect(DB_PATH)
     try:
         con.execute(DDL)
-        before = con.execute("SELECT COUNT(*) FROM gold_daily_sensor").fetchone()[0]
+        before = con.execute("SELECT COUNT(*) FROM gold_daily_sensor").fetchall()[0][0]
         con.register("gold_df", gold_df)
         con.execute(UPSERT)
-        after = con.execute("SELECT COUNT(*) FROM gold_daily_sensor").fetchone()[0]
+        after = con.execute("SELECT COUNT(*) FROM gold_daily_sensor").fetchall()[0][0]
         log.info("Load: day=%s verilen=%d COUNT evvel=%d sonra=%d",
                  day, len(gold_df), before, after)
     finally:
