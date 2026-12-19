@@ -86,3 +86,160 @@
 2026-12-19 09:57:57,433 INFO transform Gold: 4 setir (sensor x gun)
 2026-12-19 09:57:57,490 INFO load Load: day=2026-11-03 verilen=4 COUNT evvel=4 sonra=4
 2026-12-19 09:57:57,500 INFO pipeline Pipeline bitdi: day=2026-11-03
+2026-12-19 11:13:52,071 INFO extract Extract basladi: day=2026-11-03
+2026-12-19 11:13:52,085 INFO client HTTP page=1 attempt=1 status=200
+2026-12-19 11:13:52,108 INFO client HTTP page=2 attempt=1 status=200
+2026-12-19 11:13:52,132 INFO client HTTP page=3 attempt=1 status=200
+2026-12-19 11:13:52,155 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 11:13:52,176 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 11:13:52,193 INFO client HTTP page=6 attempt=1 status=200
+2026-12-19 11:13:52,195 INFO extract Extract bitdi: day=2026-11-03 pages=5 rows=96
+2026-12-19 11:13:52,280 INFO airflow.sdk.definitions.dag [DAG TEST] end task task_id=extract_task map_index=-1
+2026-12-19 11:13:52,299 INFO airflow.sdk.definitions.dag [DAG TEST] starting task_id=transform_task map_index=-1
+2026-12-19 11:13:52,301 INFO airflow.sdk.definitions.dag [DAG TEST] running task <TaskInstance: week4_2026201185.transform_task manual__2026-12-19T07:13:45.716872+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a28d26-475f-7bf4-ab7f-90c3f3f8f6c1>
+2026-12-19 11:13:54,802 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 11:13:54,901 INFO transform Silver yazildi: silver/2026-11-03/readings.parquet
+2026-12-19 11:13:54,963 INFO airflow.sdk.definitions.dag [DAG TEST] end task task_id=transform_task map_index=-1
+2026-12-19 11:13:54,977 INFO airflow.sdk.definitions.dag [DAG TEST] starting task_id=load_task map_index=-1
+2026-12-19 11:13:54,978 INFO airflow.sdk.definitions.dag [DAG TEST] running task <TaskInstance: week4_2026201185.load_task manual__2026-12-19T07:13:45.716872+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a28d26-4760-7316-b183-431ba3191046>
+2026-12-19 11:13:55,450 INFO transform Validate OK: 96 setir
+2026-12-19 11:13:55,465 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:13:55,570 INFO load Load: day=2026-11-03 verilen=4 COUNT evvel=0 sonra=4
+2026-12-19 11:13:55,630 INFO airflow.sdk.definitions.dag [DAG TEST] end task task_id=load_task map_index=-1
+2026-12-19 11:13:55,650 ERROR sqlalchemy.pool.impl.AsyncAdaptedQueuePool Exception closing connection <AdaptedConnection <aiosqlite.core.Connection object at 0x74a5ee6b69f0>>
+Traceback (most recent call last):
+  File "/home/lamiye/airflow-venv/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 372, in _close_connection
+    self._dialect.do_close(connection)
+  File "/home/lamiye/airflow-venv/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 960, in do_close
+    dbapi_connection.close()
+  File "/home/lamiye/airflow-venv/lib/python3.12/site-packages/sqlalchemy/dialects/sqlite/aiosqlite.py", line 248, in close
+    self._handle_exception(error)
+  File "/home/lamiye/airflow-venv/lib/python3.12/site-packages/sqlalchemy/connectors/asyncio.py", line 430, in _handle_exception
+    self._handle_exception_no_connection(self.dbapi, error)
+  File "/home/lamiye/airflow-venv/lib/python3.12/site-packages/sqlalchemy/dialects/sqlite/aiosqlite.py", line 260, in _handle_exception_no_connection
+    super()._handle_exception_no_connection(dbapi, error)
+  File "/home/lamiye/airflow-venv/lib/python3.12/site-packages/sqlalchemy/connectors/asyncio.py", line 427, in _handle_exception_no_connection
+    raise error.with_traceback(exc_info[2])
+  File "/home/lamiye/airflow-venv/lib/python3.12/site-packages/sqlalchemy/dialects/sqlite/aiosqlite.py", line 236, in close
+    await_(self._connection.close())
+  File "/home/lamiye/airflow-venv/lib/python3.12/site-packages/sqlalchemy/util/concurrency.py", line 161, in await_
+    raise exc.MissingGreenlet(
+sqlalchemy.exc.MissingGreenlet: greenlet_spawn has not been called; can't call await_() here. Was IO attempted in an unexpected place? (Background on this error at: https://sqlalche.me/e/21/xd2s)
+2026-12-19 11:36:21,218 INFO extract Extract basladi: day=2026-11-05
+2026-12-19 11:36:21,223 INFO extract Extract basladi: day=2026-11-02
+2026-12-19 11:36:21,228 INFO extract Extract basladi: day=2026-11-07
+2026-12-19 11:36:21,234 INFO extract Extract basladi: day=2026-11-04
+2026-12-19 11:36:21,264 INFO client HTTP page=1 attempt=1 status=200
+2026-12-19 11:36:21,267 INFO client HTTP page=1 attempt=1 status=200
+2026-12-19 11:36:21,288 INFO extract Extract basladi: day=2026-11-01
+2026-12-19 11:36:21,293 INFO client HTTP page=2 attempt=1 status=200
+2026-12-19 11:36:21,295 INFO client HTTP page=2 attempt=1 status=200
+2026-12-19 11:36:21,300 INFO client HTTP page=2 attempt=1 status=200
+2026-12-19 11:36:21,305 INFO client HTTP page=1 attempt=1 status=503
+2026-12-19 11:36:21,307 WARNING client RETRY page=1 attempt=1 wait=1.07
+2026-12-19 11:36:21,322 INFO client HTTP page=3 attempt=1 status=200
+2026-12-19 11:36:21,326 INFO client HTTP page=3 attempt=1 status=200
+2026-12-19 11:36:21,329 INFO client HTTP page=3 attempt=1 status=200
+2026-12-19 11:36:21,345 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 11:36:21,347 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 11:36:21,350 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 11:36:21,353 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 11:36:21,367 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 11:36:21,370 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 11:36:21,373 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 11:36:21,374 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 11:36:21,388 INFO client HTTP page=6 attempt=1 status=200
+2026-12-19 11:36:21,391 INFO client HTTP page=6 attempt=1 status=200
+ges=5 rows=96
+2026-12-19 11:36:21,393 INFO extract Extract bitdi: day=2026-11-07 pages=5 rows=96
+2026-12-19 11:36:21,396 INFO client HTTP page=6 attempt=1 status=200
+2026-12-19 11:36:21,400 INFO extract Extract bitdi: day=2026-11-05 pages=5 rows=96
+2026-12-19 11:36:21,402 WARNING client RETRY page=6 attempt=1 wait=1.97
+2026-12-19 11:36:21,418 INFO extract Extract basladi: day=2026-11-06
+2026-12-19 11:36:21,428 INFO client HTTP page=1 attempt=1 status=200
+2026-12-19 11:36:21,447 INFO client HTTP page=2 attempt=1 status=200
+2026-12-19 11:36:21,469 INFO client HTTP page=3 attempt=1 status=200
+2026-12-19 11:36:21,496 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 11:36:21,516 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 11:36:21,535 INFO client HTTP page=6 attempt=1 status=200
+2026-12-19 11:36:21,537 INFO extract Extract bitdi: day=2026-11-06 pages=5 rows=96
+2026-12-19 11:36:21,888 INFO extract Extract basladi: day=2026-12-19
+2026-12-19 11:36:21,898 INFO client HTTP page=1 attempt=1 status=200
+2026-12-19 11:36:21,919 INFO client HTTP page=2 attempt=1 status=503
+2026-12-19 11:36:21,920 WARNING client RETRY page=2 attempt=1 wait=1.73
+2026-12-19 11:36:22,380 INFO client HTTP page=1 attempt=2 status=200
+2026-12-19 11:36:22,399 INFO client HTTP page=2 attempt=1 status=503
+2026-12-19 11:36:22,400 WARNING client RETRY page=2 attempt=1 wait=1.78
+2026-12-19 11:36:23,383 INFO client HTTP page=6 attempt=2 status=200
+2026-12-19 11:36:23,385 INFO extract Extract bitdi: day=2026-11-02 pages=5 rows=96
+2026-12-19 11:36:23,658 INFO client HTTP page=2 attempt=2 status=200
+2026-12-19 11:36:23,681 INFO client HTTP page=3 attempt=1 status=200
+2026-12-19 11:36:23,703 INFO client HTTP page=4 attempt=1 status=429
+2026-12-19 11:36:23,705 WARNING client RETRY page=4 attempt=1 wait=2.06
+2026-12-19 11:36:23,905 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 11:36:23,912 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 11:36:23,999 INFO transform Silver yazildi: silver/2026-11-07/readings.parquet
+2026-12-19 11:36:24,002 INFO transform Silver yazildi: silver/2026-11-04/readings.parquet
+2026-12-19 11:36:24,004 INFO transform Silver yazildi: silver/2026-11-05/readings.parquet
+2026-12-19 11:36:24,007 INFO transform Silver yazildi: silver/2026-11-06/readings.parquet
+2026-12-19 11:36:24,186 INFO client HTTP page=2 attempt=2 status=200
+2026-12-19 11:36:24,218 INFO client HTTP page=3 attempt=1 status=200
+2026-12-19 11:36:24,246 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 11:36:24,277 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 11:36:24,302 INFO client HTTP page=6 attempt=1 status=200
+2026-12-19 11:36:24,304 INFO extract Extract bitdi: day=2026-11-01 pages=5 rows=96
+2026-12-19 11:36:25,775 INFO client HTTP page=4 attempt=2 status=200
+2026-12-19 11:36:25,803 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 11:36:25,825 INFO client HTTP page=6 attempt=1 status=200
+2026-12-19 11:36:25,828 INFO extract Extract bitdi: day=2026-12-19 pages=5 rows=96
+2026-12-19 11:36:25,944 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 11:36:26,040 INFO transform Silver yazildi: silver/2026-11-02/readings.parquet
+2026-12-19 11:36:26,141 INFO transform Validate OK: 96 setir
+2026-12-19 11:36:26,143 INFO transform Validate OK: 96 setir
+2026-12-19 11:36:26,164 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:36:26,169 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:36:26,171 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:36:26,205 INFO transform Validate OK: 96 setir
+2026-12-19 11:36:26,273 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:36:26,351 INFO load Load: day=2026-11-07 verilen=4 COUNT evvel=4 sonra=8
+2026-12-19 11:36:26,907 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 11:36:26,988 INFO transform Silver yazildi: silver/2026-11-01/readings.parquet
+2026-12-19 11:36:28,032 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 11:36:28,117 INFO transform Silver yazildi: silver/2026-12-19/readings.parquet
+2026-12-19 11:36:28,190 INFO transform Validate OK: 96 setir
+2026-12-19 11:36:28,249 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:36:28,336 INFO load Load: day=2026-11-02 verilen=4 COUNT evvel=8 sonra=12
+2026-12-19 11:36:29,241 INFO transform Validate OK: 96 setir
+2026-12-19 11:36:29,258 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:36:29,326 INFO load Load: day=2026-11-01 verilen=4 COUNT evvel=12 sonra=16
+2026-12-19 11:36:30,288 INFO transform Validate OK: 96 setir
+2026-12-19 11:36:30,304 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:36:30,365 INFO load Load: day=2026-12-19 verilen=4 COUNT evvel=16 sonra=20
+2026-12-19 11:37:28,266 INFO transform Validate OK: 96 setir
+2026-12-19 11:37:28,304 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:37:28,308 INFO transform Validate OK: 96 setir
+2026-12-19 11:37:28,336 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:37:28,376 INFO transform Validate OK: 96 setir
+2026-12-19 11:37:28,399 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:37:28,406 INFO load Load: day=2026-11-05 verilen=4 COUNT evvel=20 sonra=24
+2026-12-19 11:38:30,657 INFO transform Validate OK: 96 setir
+2026-12-19 11:38:30,676 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:38:30,687 INFO transform Validate OK: 96 setir
+2026-12-19 11:38:30,705 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:38:30,754 INFO load Load: day=2026-11-06 verilen=4 COUNT evvel=24 sonra=28
+2026-12-19 11:39:32,252 INFO transform Validate OK: 96 setir
+2026-12-19 11:39:32,267 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:39:32,329 INFO load Load: day=2026-11-04 verilen=4 COUNT evvel=28 sonra=32
+2026-12-19 11:45:17,148 INFO extract Extract basladi: day=2026-11-03
+2026-12-19 11:45:17,160 INFO client HTTP page=1 attempt=1 status=200
+2026-12-19 11:45:17,174 INFO client HTTP page=2 attempt=1 status=200
+2026-12-19 11:45:17,188 INFO client HTTP page=3 attempt=1 status=200
+2026-12-19 11:45:17,202 INFO client HTTP page=4 attempt=1 status=200
+2026-12-19 11:45:17,216 INFO client HTTP page=5 attempt=1 status=200
+2026-12-19 11:45:17,231 INFO client HTTP page=6 attempt=1 status=200
+2026-12-19 11:45:17,232 INFO extract Extract bitdi: day=2026-11-03 pages=5 rows=96
+2026-12-19 11:45:18,689 INFO transform Transform: 96 setir giris, 96 setir cixis, 0 atildi
+2026-12-19 11:45:18,740 INFO transform Silver yazildi: silver/2026-11-03/readings.parquet
+2026-12-19 11:45:21,008 INFO transform Validate OK: 96 setir
+2026-12-19 11:45:21,024 INFO transform Gold: 4 setir (sensor x gun)
+2026-12-19 11:45:21,098 INFO load Load: day=2026-11-03 verilen=4 COUNT evvel=32 sonra=32
